@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产豆花视频_豆花视频制作教程_豆花短视频平台</title>
+<meta name="description" content="国产豆花视频专注中式甜品短片创作，收录豆花视频制作教程、非遗匠人纪录片与城市甜品味觉影像，让每一碗豆花都被看见。">
+<meta name="keywords" content="国产豆花视频,豆花视频制作教程,豆花短视频平台,豆花甜品,中式甜品视频">
+<meta name="theme-color" content="#2f6f63">
+<link rel="canonical" href="https://www.douhuavideo.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "国产豆花视频",
+  "url": "https://www.douhuavideo.cn/",
+  "description": "国产豆花视频是以中式豆花甜品为主题的短视频创作与分享品牌，提供豆花视频制作教程与匠人纪录影像。",
+  "slogan": "每一碗豆花，都值得被记录",
+  "foundingDate": "2019-05"
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f63;
+  --brand-deep:#1d4a42;
+  --brand-light:#dff0e9;
+  --accent:#e08a4c;
+  --accent-soft:#fbe7d6;
+  --ink:#22322f;
+  --ink-soft:#556763;
+  --line:#d7e4df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(29,74,66,.10);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 11px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible{box-shadow:0 0 0 3px rgba(224,138,76,.5);border-radius:8px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:18px;height:66px}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:clamp(8px,1.6vw,26px);list-style:none;margin:0;padding:0}
+nav.main a{
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  padding:6px 2px;border-bottom:2px solid transparent;transition:.25s;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;
+  padding:9px 18px;border-radius:999px;border:none;cursor:pointer;transition:.25s;
+}
+.nav-cta:hover{background:var(--brand-deep);color:#fff;transform:translateY(-1px)}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  width:44px;height:42px;border-radius:12px;cursor:pointer;position:relative;
+}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.burger span:nth-child(1){top:14px}
+.burger span:nth-child(2){top:20px}
+.burger span:nth-child(3){top:26px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:900px){
+  nav.main{
+    position:absolute;top:66px;left:0;right:0;margin:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;gap:0;padding:8px 0}
+  nav.main a{display:block;padding:13px clamp(16px,4vw,32px);border-bottom:1px solid var(--line)}
+  .burger{display:block}
+  .nav-cta{display:none}
+}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#eaf5f0 0%,#f7fbf9 46%,#fdf0e4 100%);
+  padding:clamp(44px,7vw,86px) 0 clamp(38px,6vw,70px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,54px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--brand-light);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;letter-spacing:1px;
+  padding:6px 14px;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.25;
+  margin:18px 0 14px;letter-spacing:.5px;color:var(--brand-deep);
+}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;
+  background:var(--accent-soft);z-index:-1;border-radius:4px;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.03rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:var(--card);
+  border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);
+  border:1px solid var(--line);font-size:.85rem;font-weight:700;color:var(--brand-deep);
+}
+.hero-badge b{display:block;font-size:1.3rem;color:var(--accent)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-badge{left:12px}
+}
+/* ---------- stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,2vw,22px);
+  margin-top:clamp(28px,4vw,44px);
+}
+.stat{
+  background:rgba(255,255,255,.75);border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px 18px;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+@media (max-width:560px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+/* ---------- section base ---------- */
+section.block{padding:clamp(48px,7vw,88px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(24px,4vw,42px)}
+.sec-tag{
+  font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,2.05rem);line-height:1.35;
+  margin:8px 0 12px;color:var(--brand-deep);
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  margin-bottom:26px;
+}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:8px;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 16px;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;background:transparent;color:var(--ink);
+  width:clamp(120px,22vw,200px);font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--brand-light);color:var(--brand-deep);
+  border-radius:999px;padding:7px 14px;font-weight:700;font-size:.82rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand);color:#fff}
+@media (max-width:640px){
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+}
+/* ---------- video cards ---------- */
+.video-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:clamp(16px,2.4vw,26px);
+}
+@media (max-width:980px){.video-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.video-grid{grid-template-columns:1fr}}
+.vcard{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+  position:relative;
+}
+.vcard:hover,.vcard:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd8ce;
+}
+.vcard .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e8f1ed}
+.vcard .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.vcard:hover .thumb img{transform:scale(1.06)}
+.vcard .tag{
+  position:absolute;top:12px;left:12px;background:rgba(29,74,66,.88);color:#fff;
+  font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.5px;
+}
+.vcard .body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.vcard h3{font-size:1.05rem;line-height:1.45;margin:0 0 8px;color:var(--brand-deep)}
+.vcard p.desc{font-size:.9rem;color:var(--ink-soft);margin:0 0 14px;flex:1}
+.meta{display:flex;align-items:center;gap:12px;font-size:.8rem;color:#7d8f8a}
+.meta .like{
+  margin-left:auto;display:inline-flex;align-items:center;gap:5px;
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:5px 12px;font-size:.8rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.22s;
+}
+.meta .like:hover{border-color:var(--accent);color:var(--accent)}
+.meta .like[data-liked="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b4612a}
+.no-result{
+  display:none;text-align:center;padding:44px 18px;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block}
+/* ---------- craft / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split.rev .txt{order:2}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-deep);margin:0 0 14px;line-height:1.35}
+.split p{color:var(--ink-soft)}
+.checks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.checks li{
+  display:flex;gap:10px;align-items:flex-start;font-size:.93rem;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px;
+}
+.checks li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand);font-size:.8rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+@media (max-width:820px){
+  .split{grid-template-columns:1fr}
+  .split.rev .txt{order:0}
+}
+/* ---------- creators ---------- */
+.creators{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px)}
+.creator{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 18px;text-align:center;transition:.28s;cursor:pointer;
+}
+.creator:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.creator img{
+  width:74px;height:74px;border-radius:50%;object-fit:cover;margin:0 auto 12px;
+  border:3px solid var(--brand-light);
+}
+.creator h3{margin:0 0 4px;font-size:.98rem;color:var(--brand-deep)}
+.creator span{font-size:.8rem;color:var(--ink-soft)}
+.creator .fav{
+  margin-top:12px;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:6px 14px;font-size:.78rem;font-weight:700;
+  color:var(--ink-soft);cursor:pointer;transition:.22s;
+}
+.creator .fav:hover{border-color:var(--accent);color:var(--accent)}
+.creator .fav[data-fav="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b4612a}
+@media (max-width:820px){.creators{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:420px){.creators{grid-template-columns:1fr}}
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:26px;border-left:2px solid var(--line);display:grid;gap:26px}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-34px;top:7px;width:14px;height:14px;border-radius:50%;
+  background:var(--card);border:3px solid var(--accent);
+}
+.tl-item h3{margin:0 0 4px;font-size:1.02rem;color:var(--brand-deep)}
+.tl-item time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.tl-item p{margin:6px 0 0;color:var(--ink-soft);font-size:.92rem}
+/* ---------- faq ---------- */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  padding:16px 48px 16px 18px;cursor:pointer;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:1.2rem;color:var(--brand);transition:transform .3s;
+}
+.faq-q[aria-expanded="true"]::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{margin:0;padding:0 18px 18px;color:var(--ink-soft);font-size:.92rem}
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),#2a6357 60%,#357a6b);
+  color:#eaf4f0;border-radius:24px;padding:clamp(30px,5vw,56px);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:26px;align-items:center;
+}
+.cta-band h2{margin:0 0 10px;color:#fff;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35}
+.cta-band p{margin:0;color:#cfe3dc;font-size:.95rem}
+.cta-form{display:flex;flex-direction:column;gap:10px}
+.cta-form input{
+  border:none;border-radius:12px;padding:13px 16px;font-size:.92rem;font-family:inherit;
+  background:rgba(255,255,255,.95);color:var(--ink);outline:none;
+}
+.cta-form input:focus{box-shadow:0 0 0 3px rgba(224,138,76,.6)}
+.cta-form button{
+  border:none;border-radius:12px;padding:13px 16px;font-weight:800;font-size:.95rem;
+  background:var(--accent);color:#3a2413;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.cta-form button:hover{background:#ef9c5e;transform:translateY(-2px)}
+.form-tip{font-size:.82rem;color:#ffe6cf;min-height:1.2em;margin:0}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr}}
+/* ---------- footer ---------- */
+footer.site{
+  background:#173a34;color:#c7ded6;padding:clamp(36px,5vw,60px) 0 24px;margin-top:clamp(48px,6vw,80px);
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(20px,3vw,40px)}
+footer.site h3{font-size:.95rem;color:#fff;margin:0 0 14px;letter-spacing:.5px}
+footer.site a{color:#c7ded6;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.foot-brand p{font-size:.88rem;color:#a9c6bd;margin:12px 0 0;max-width:30em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+  font-size:.82rem;color:#94b5ab;
+}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+/* ---------- toast / modal / top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.88rem;font-weight:700;opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;box-shadow:var(--shadow);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,58,52,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:150;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--card);border-radius:20px;max-width:520px;width:100%;
+  padding:clamp(22px,4vw,34px);box-shadow:0 20px 50px rgba(0,0,0,.25);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 8px;color:var(--brand-deep);font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.92rem;margin:0 0 16px}
+.modal .close{
+  margin-top:6px;width:100%;border:none;border-radius:12px;padding:12px;
+  background:var(--brand);color:#fff;font-weight:800;cursor:pointer;font-family:inherit;
+}
+.modal .close:hover{background:var(--brand-deep)}
+#toTop{
+  position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="国产豆花视频首页"><span class="dot" aria-hidden="true"></span>国产豆花视频</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">精选片单</a></li>
+        <li><a href="#craft">豆花工艺</a></li>
+        <li><a href="#creators">创作者</a></li>
+        <li><a href="#story">品牌历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" data-open-modal>投稿入口</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">中式甜品 · 影像记录</span>
+          <h1>把一碗<em>国产豆花</em>，拍成值得反复播放的视频</h1>
+          <p class="lead">国产豆花视频从街巷小摊出发，用镜头记录点卤、凝脂、淋糖的每一道细节。我们相信豆花不只是甜品，更是地域风味的入口——甜咸之争、南北方做法、非遗技艺，都在一段段视频里被认真对待。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">观看精选片单</a>
+            <a class="btn btn-ghost" href="#craft">了解豆花工艺</a>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=70" alt="白色碗中盛放嫩滑豆花，淋上琥珀色糖浆的国产豆花视频拍摄现场" width="900" height="675" loading="eager">
+          <figcaption class="hero-badge"><b>1,860+</b>条豆花视频作品</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>7 年</b><span>持续记录豆花风味</span></div>
+        <div class="stat"><b>31 省</b><span>地方豆花取材覆盖</span></div>
+        <div class="stat"><b>420 位</b><span>签约与入驻创作者</span></div>
+        <div class="stat"><b>2.4 亿</b><span>豆花视频累计播放</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="block" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Selected Works</span>
+        <h2>国产豆花视频精选片单</h2>
+        <p>按风味与题材分类整理，既有十分钟的豆花视频制作教程，也有三分钟的摊贩人物速写。点击标签筛选，或直接输入关键词查找你想看的那一碗。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="教程" aria-pressed="false">制作教程</button>
+        <button class="chip" data-filter="人物" aria-pressed="false">人物故事</button>
+        <button class="chip" data-filter="地域" aria-pressed="false">地域风味</button>
+        <button class="chip" data-filter="技艺" aria-pressed="false">非遗技艺</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索豆花视频关键词" aria-label="搜索豆花视频">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="vcard" data-cat="教程" data-keywords="石膏点卤 豆花视频制作教程 家庭版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=70" alt="家庭厨房中演示石膏点卤的豆花视频制作教程画面" loading="lazy" width="700" height="437">
+            <span class="tag">教程</span>
+          </div>
+          <div class="body">
+            <h3>石膏点卤的十二分钟：家庭版豆花视频制作教程</h3>
+            <p class="desc">从泡豆、磨浆到冲浆温度控制，完整拆解家庭厨房也能复现的嫩豆花流程，附失败案例对照。</p>
+            <div class="meta">
+              <span>12:08</span><span>教程</span>
+              <button class="like" data-liked="false" data-count="342" aria-label="点赞这条豆花视频">♥ <span>342</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="人物" data-keywords="早餐摊 摊主 豆花视频 人物纪录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=700&q=70" alt="清晨早餐摊主舀起豆花的国产豆花视频人物纪录镜头" loading="lazy" width="700" height="437">
+            <span class="tag">人物故事</span>
+          </div>
+          <div class="body">
+            <h3>凌晨四点的豆花摊：一位摊主与三十年的清晨</h3>
+            <p class="desc">跟随摊主老周的一天，看一锅豆花如何在两小时内卖完，以及他对甜咸两种浇头的坚持。</p>
+            <div class="meta">
+              <span>08:35</span><span>人物</span>
+              <button class="like" data-liked="false" data-count="518" aria-label="点赞这条豆花视频">♥ <span>518</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="地域" data-keywords="川渝 麻辣豆花 地域风味 豆花视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=70" alt="川渝风味麻辣豆花配红油蘸碟的地域豆花视频画面" loading="lazy" width="700" height="437">
+            <span class="tag">地域风味</span>
+          </div>
+          <div class="body">
+            <h3>川渝麻辣豆花：一勺红油里的地域脾气</h3>
+            <p class="desc">从胆水豆花的韧性说起，讲清麻辣蘸碟的配比逻辑，以及为什么它必须配一碗白米饭。</p>
+            <div class="meta">
+              <span>09:42</span><span>地域</span>
+              <button class="like" data-liked="false" data-count="276" aria-label="点赞这条豆花视频">♥ <span>276</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="技艺" data-keywords="非遗 卤水 豆花技艺 豆花视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=70" alt="非遗卤水点制豆花技艺的国产豆花视频特写" loading="lazy" width="700" height="437">
+            <span class="tag">非遗技艺</span>
+          </div>
+          <div class="body">
+            <h3>卤水点豆花：一门靠手感传承的非遗技艺</h3>
+            <p class="desc">老师傅不用温度计，只看浆面光泽判断下卤时机，这段豆花视频记录了完整的手上功夫。</p>
+            <div class="meta">
+              <span>15:20</span><span>技艺</span>
+              <button class="like" data-liked="false" data-count="693" aria-label="点赞这条豆花视频">♥ <span>693</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="教程" data-keywords="甜豆花 糖水 豆花视频制作教程 甜品">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=70" alt="淋上红糖姜汁的甜豆花甜品视频拍摄画面" loading="lazy" width="700" height="437">
+            <span class="tag">教程</span>
+          </div>
+          <div class="body">
+            <h3>红糖姜汁甜豆花：三种糖水的层次搭配</h3>
+            <p class="desc">红糖、冰糖与姜汁分别承担什么角色？这条豆花视频用一杯豆花讲完甜味设计的底层思路。</p>
+            <div class="meta">
+              <span>10:15</span><span>教程</span>
+              <button class="like" data-liked="false" data-count="405" aria-label="点赞这条豆花视频">♥ <span>405</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="地域" data-keywords="江南 咸豆花 虾皮 紫菜 地域风味">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=700&q=70" alt="江南咸豆花配虾皮紫菜榨菜的豆花视频画面" loading="lazy" width="700" height="437">
+            <span class="tag">地域风味</span>
+          </div>
+          <div class="body">
+            <h3>江南咸豆花：虾皮、紫菜与一勺酱油的平衡</h3>
+            <p class="desc">咸豆花的好吃不在配料多，而在顺序与温度。我们在三个城市各拍了一次同样的做法。</p>
+            <div class="meta">
+              <span>07:58</span><span>地域</span>
+              <button class="like" data-liked="false" data-count="228" aria-label="点赞这条豆花视频">♥ <span>228</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的豆花视频，试试「教程」「地域」或直接搜索「点卤」。</div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section class="block" id="craft" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Craft</span>
+        <h2>从一粒黄豆到一碗凝脂</h2>
+        <p>豆花视频之所以耐看，是因为它把看不见的化学变化，变成看得见的手上节奏。我们把拍摄中反复验证的关键节点整理出来，方便你在家复现，也方便你在镜头前讲清楚。</p>
+      </div>
+
+      <div class="split">
+        <div class="txt">
+          <h2>四个关键节点决定豆花成败</h2>
+          <p>国产豆花视频的拍摄经验告诉我们：观众最爱看的不是成品，而是接近失败又稳住的那些瞬间。豆浆浓度、冲浆高度、凝固剂用量、静置时间，任何一项偏差都会直接反映在成品的光泽与断面上。</p>
+          <ul class="checks">
+            <li><strong>泡豆与磨浆：</strong>夏季浸泡 6 小时、冬季 10 小时，水豆比控制在 8:1，浆体才够浓。</li>
+            <li><strong>煮浆与降温：</strong>沸腾后再煮 5 分钟去除豆腥，降温至 80℃ 左右再冲浆，凝脂更细。</li>
+            <li><strong>凝固剂选择：</strong>石膏偏嫩、卤水偏韧、内酯最省事，三种做法适合三种不同口感偏好。</li>
+            <li><strong>静置与保温：</strong>15 分钟不晃动是底线，冬天需要加盖保温，否则容易散花。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=800&q=70" alt="磨好的豆浆冲入凝固剂形成豆花凝脂的工艺步骤照片" loading="lazy" width="800" height="600">
+      </div>
+
+      <div class="split rev" style="margin-top:clamp(36px,6vw,64px)">
+        <div class="txt">
+          <h2>为什么我们坚持实拍每一个步骤</h2>
+          <p>很多豆花视频制作教程会把过程压缩成三十秒，但真正影响结果的细节被省略了。国产豆花视频选择保留完整节奏：从豆子入水的那一刻开始，让镜头跟着时间走，让观众能判断自己做到哪一步出了问题。</p>
+          <p>这种拍法更慢，也更考验创作者。为了拍清卤水下锅时浆体的细微变化，我们的摄影团队常在自然光不足的清晨连续等待，只为那一两秒的絮状凝结。</p>
+          <ul class="checks">
+            <li>单条豆花视频平均素材时长超过 90 分钟，成片压缩到 8 至 15 分钟。</li>
+            <li>关键步骤固定机位 + 特写双机拍摄，保证细节不丢失。</li>
+            <li>失败案例同样保留，标注原因，帮助观众快速排除故障。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=800&q=70" alt="厨房中固定机位拍摄豆花视频制作过程的场景" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATORS -->
+  <section class="block" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Creators</span>
+        <h2>这些人在拍国产豆花视频</h2>
+        <p>他们是厨师、摊主、纪录片导演，也是普通的甜品爱好者。点击「收藏」把喜欢的创作者留在你的清单里，他们会持续更新豆花视频。</p>
+      </div>
+      <div class="creators">
+        <div class="creator">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="豆花视频创作者林晓白的头像" loading="lazy" width="200" height="200">
+          <h3>林晓白</h3>
+          <span>甜味豆花 · 糖水实验</span>
+          <button class="fav" data-fav="false">☆ 收藏</button>
+        </div>
+        <div class="creator">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="豆花视频创作者周师傅的头像" loading="lazy" width="200" height="200">
+          <h3>周师傅</h3>
+          <span>卤水技艺 · 三十年老手</span>
+          <button class="fav" data-fav="false">☆ 收藏</button>
+        </div>
+        <div class="creator">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=70" alt="豆花视频创作者阿茵的头像" loading="lazy" width="200" height="200">
+          <h3>阿茵</h3>
+          <span>地域风味 · 城市探店</span>
+          <button class="fav" data-fav="false">☆ 收藏</button>
+        </div>
+        <div class="creator">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=70" alt="豆花视频创作者陈牧的头像" loading="lazy" width="200" height="200">
+          <h3>陈牧</h3>
+          <span>人物纪录 · 摊贩故事</span>
+          <button class="fav" data-fav="false">☆ 收藏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="block" id="story" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Our Story</span>
+        <h2>国产豆花视频的七年</h2>
+        <p>从一支手机拍摄的早餐摊短片开始，到覆盖 31 个省份的豆花影像档案，我们把这件事做成了长期记录。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2019 年</time>
+          <h3>第一支豆花视频上线</h3>
+          <p>用一部手机记录了巷口豆花摊的清晨，意外获得大量转发，也让我们意识到这门日常手艺值得被系统性保存。</p>
+        </div>
+        <div class="tl-item">
+          <time>2021 年</time>
+          <h3>启动地方风味采集计划</h3>
+          <p>团队开始分区域拍摄甜咸豆花的不同做法，累计建立 300 余条风味笔记，形成豆花视频的选题库。</p>
+        </div>
+        <div class="tl-item">
+          <time>2023 年</time>
+          <h3>非遗技艺专题完成</h3>
+          <p>与多位卤水点制老师傅合作，完整记录手感判断下卤时机的过程，相关豆花视频被多所学校用于教学参考。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年</time>
+          <h3>创作者计划开放</h3>
+          <p>面向所有豆花爱好者开放投稿入口，提供拍摄脚本、机位建议与后期规范，让更多国产豆花视频被看见。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于国产豆花视频的常见问题</h2>
+        <p>整理自观众与创作者的提问，若仍有疑问，可通过页脚联系方式与我们沟通。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆花视频制作教程适合完全没有基础的人吗？</button>
+          <div class="faq-a"><p>适合。我们的教程从泡豆比例讲起，每个关键节点都给出可量化的参考值，并配套失败案例说明，新手按步骤操作通常两到三次即可稳定出品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">甜豆花和咸豆花在制作上有什么区别？</button>
+          <div class="faq-a"><p>豆花本体差别不大，主要区别在于凝固剂与凝固程度：甜口偏好更嫩的内酯或石膏豆花，咸口常用稍韧的卤水豆花，以便挂住酱油和配料。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向国产豆花视频投稿自己的作品？</button>
+          <div class="faq-a"><p>点击页面顶部的「投稿入口」，填写作品链接与简介即可。我们会在五个工作日内反馈，通过后会安排编辑对接画面与字幕规范。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台上的豆花视频可以转载吗？</button>
+          <div class="faq-a"><p>署名转载需保留品牌与创作者信息，商业用途请提前联系授权。我们鼓励分享，但反对去掉出处的二次搬运。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的那一碗豆花，拍给我们看</h2>
+          <p>留下邮箱，我们会发送一份免费的豆花视频拍摄清单，包含机位建议、光线设置与常见问题排查表。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱" aria-label="电子邮箱">
+          <button type="submit">获取拍摄清单</button>
+          <p class="form-tip" id="formTip" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" style="color:#fff"><span class="dot" aria-hidden="true"></span>国产豆花视频</a>
+        <p>以中式豆花甜品为主题的短视频创作与分享品牌，持续记录地方风味、非遗技艺与摊贩故事，让国产豆花视频成为可检索的味觉档案。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#works">精选片单</a></li>
+          <li><a href="#craft">豆花工艺</a></li>
+          <li><a href="#creators">创作者</a></li>
+          <li><a href="#story">品牌历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#works">豆花视频制作教程</a></li>
+          <li><a href="#works">卤水豆花技艺</a></li>
+          <li><a href="#works">甜咸豆花之争</a></li>
+          <li><a href="#works">豆花短视频平台</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@douhuavideo.cn</li>
+          <li>投稿咨询：press@douhuavideo.cn</li>
+          <li>内容更新：每周三、周六</li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国产豆花视频 · 保留所有权利</span>
+      <button class="chip" id="copyLink" style="background:transparent;color:#c7ded6;border-color:rgba(255,255,255,.25)">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口已开放</h3>
+    <p>请把你的豆花视频链接、拍摄地点与一段 100 字以内的简介发送至 press@douhuavideo.cn，我们会在五个工作日内回复。通过后编辑将与你确认字幕规范与封面尺寸。</p>
+    <button class="close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.vcard'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var desc = card.querySelector('.desc').textContent.toLowerCase();
+      var matchCat = activeFilter === 'all' || cat === activeFilter;
+      var matchQ = !q || kw.indexOf(q) > -1 || title.indexOf(q) > -1 || desc.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(cards.some(function(c){ return c.style.display !== 'none'; })){
+      showToast('已按「' + (searchInput.value || '全部') + '」筛选豆花视频');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞数字变化 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like'), function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var num = btn.querySelector('span');
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        num.textContent = base;
+      }else{
+        btn.setAttribute('data-liked','true');
+        num.textContent = base + 1;
+        showToast('已为这条豆花视频点赞');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav'), function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.getAttribute('data-fav') === 'true';
+      btn.setAttribute('data-fav', fav ? 'false' : 'true');
+      btn.textContent = fav ? '☆ 收藏' : '★ 已收藏';
+      showToast(fav ? '已取消收藏该创作者' : '已收藏该创作者');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var answer = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      answer.style.maxHeight = expanded ? '0px' : (answer.scrollHeight + 'px');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open-modal]'), function(b){
+    b.addEventListener('click', function(){ mask.classList.add('show'); });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 邮箱表单前端反馈 */
+  var ctaForm = document.getElementById('ctaForm');
+  var emailInput = document.getElementById('emailInput');
+  var formTip = document.getElementById('formTip');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    if(!v){
+      formTip.textContent = '请先填写邮箱地址，我们会把拍摄清单发给你。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formTip.textContent = '邮箱格式好像不太对，请再检查一次。';
+      return;
+    }
+    formTip.textContent = '提交成功，拍摄清单将在一个工作日内送达 ' + v;
+    emailInput.value = '';
+    showToast('提交成功，请留意邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
